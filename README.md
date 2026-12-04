@@ -2,6 +2,16 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+## Configure the TMDB API key
+
+Create a `.env.local` file in the project root and add your TMDB API key:
+
+```env
+EXPO_PUBLIC_TMDB_API_KEY=your_tmdb_api_key
+```
+
+`.env.local` is ignored by Git. Use `.env.example` as a template, and never commit your actual key. Expo embeds `EXPO_PUBLIC_` variables in the app bundle, so this keeps the key out of GitHub but does not make it secret from app users. For stronger protection, use a backend to make TMDB requests.
+
 ## Get started
 
 1. Install dependencies
